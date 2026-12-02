@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sooz — Portafolio</title>
+    <meta
+      name="description"
+      content="Portafolio de Sooz: diseño y desarrollo web con foco en claridad, detalle y producto."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="logo" href="#inicio">Sooz</a>
+      <nav class="nav" aria-label="Principal">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-copy">
+          <p class="brand">Sooz</p>
+          <h1>Diseño y código que se sienten hechos a propósito.</h1>
+          <p class="lede">
+            Construyo interfaces claras, con ritmo visual y atención al detalle —
+            del concepto a la implementación.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#proyectos">Ver proyectos</a>
+            <a class="btn btn-ghost" href="#contacto">Escribirme</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-plane"></div>
+          <div class="hero-accent"></div>
+        </div>
+      </section>
+
+      <section class="section projects" id="proyectos">
+        <div class="section-head">
+          <h2>Proyectos</h2>
+          <p>Selección de trabajos recientes en producto digital y web.</p>
+        </div>
+        <ul class="project-list">
+          <li class="project">
+            <a href="#" class="project-link">
+              <span class="project-meta">01 — Producto</span>
+              <h3>Nova Analytics</h3>
+              <p>Dashboard de métricas con foco en lectura rápida y jerarquía limpia.</p>
+              <span class="project-arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li class="project">
+            <a href="#" class="project-link">
+              <span class="project-meta">02 — Branding + Web</span>
+              <h3>Atelier Lumen</h3>
+              <p>Sitio editorial para un estudio creativo, tipografía fuerte y ritmo pausado.</p>
+              <span class="project-arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li class="project">
+            <a href="#" class="project-link">
+              <span class="project-meta">03 — App</span>
+              <h3>Orbit Tasks</h3>
+              <p>App de productividad con flujos simples y microinteracciones discretas.</p>
+              <span class="project-arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section about" id="sobre-mi">
+        <div class="section-head">
+          <h2>Sobre mí</h2>
+          <p>Una mezcla de diseño visual y desarrollo front-end.</p>
+        </div>
+        <div class="about-body">
+          <p>
+            Me interesa el espacio donde la estética y la usabilidad se encuentran:
+            tipografía con carácter, layouts con aire, y código mantenible.
+            Trabajo con HTML, CSS, JavaScript y herramientas modernas de front-end.
+          </p>
+          <ul class="skills">
+            <li>UI / UX</li>
+            <li>HTML &amp; CSS</li>
+            <li>JavaScript</li>
+            <li>Responsive</li>
+            <li>Prototipado</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section contact" id="contacto">
+        <div class="section-head">
+          <h2>Contacto</h2>
+          <p>¿Tienes un proyecto en mente? Hablemos.</p>
+        </div>
+        <a class="contact-mail" href="mailto:hola@sooz.dev">hola@sooz.dev</a>
+        <div class="socials">
+          <a href="#" rel="noopener noreferrer">GitHub</a>
+          <a href="#" rel="noopener noreferrer">LinkedIn</a>
+          <a href="#" rel="noopener noreferrer">Dribbble</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Sooz. Hecho con intención.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
