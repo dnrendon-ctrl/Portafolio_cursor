@@ -183,10 +183,9 @@ ul {
   font-weight: 800;
   font-size: clamp(2.1rem, 5.5vw, 4.25rem);
   letter-spacing: -0.05em;
-  line-height: 0.98;
+  line-height: 0.95;
   margin-bottom: 1.25rem;
   color: var(--ink);
-  white-space: nowrap;
   animation: rise 0.9s var(--ease) both;
 }
 
