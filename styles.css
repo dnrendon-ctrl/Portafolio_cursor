@@ -185,7 +185,7 @@ ul {
   line-height: 0.98;
   margin-bottom: 1.25rem;
   color: var(--ink);
-  max-width: 12ch;
+  max-width: 10ch;
   animation: rise 0.9s var(--ease) both;
 }
 

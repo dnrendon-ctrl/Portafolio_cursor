@@ -1,4 +1,4 @@
-# Book Daniel Rendon
+# Daniel Rendón
 
 Portafolio web personal de una página: hero, proyectos, sobre mí y contacto.
 
