@@ -88,10 +88,11 @@ ul {
 .logo {
   font-family: var(--font-display);
   font-weight: 800;
-  font-size: clamp(0.85rem, 2.2vw, 1.15rem);
+  font-size: 1.1rem;
   letter-spacing: -0.03em;
-  max-width: 60%;
-  line-height: 1.15;
+  line-height: 1;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .nav {
@@ -185,7 +186,7 @@ ul {
   line-height: 0.98;
   margin-bottom: 1.25rem;
   color: var(--ink);
-  max-width: 10ch;
+  white-space: nowrap;
   animation: rise 0.9s var(--ease) both;
 }
 
